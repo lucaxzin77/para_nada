@@ -1,0 +1,8 @@
+frmConsBox = 44, 58, 595, 514, , 22, 29, 573, 485, C
+Module1 = 66, 87, 617, 543, 
+frmConsBox1 = 88, 116, 639, 572, , 66, 87, 617, 543, C
+frmSaidaProduto = 88, 116, 728, 514, , 110, 145, 661, 601, C
+relAcessorios = 0, 0, 0, 0, C, 0, 0, 807, 488, C
+frmControlePeso = 132, 174, 939, 662, , 110, 145, 917, 633, C
+frmBaixaProdutoAcabado = 44, 58, 851, 514, Z, 22, 29, 829, 485, C
+frmBaixaBobina = 44, 58, 884, 514, , 22, 29, 862, 485, C
